@@ -23,6 +23,8 @@ DUS's product is a defensible route across land: survey grids, plat maps, sectio
 | Neutrals | `#EBEBEB`, `#F5F5F5`, white | Whitespace is a brand asset. Default ground is white. |
 | **Never: light blue** | `#7EC0D6`, `#D6ECF3`, `#EDF6FA` (teal-200/100/050) and any pale blue tint | Banned in every role: fills, table stripes, hairlines, map land/water, chart series, dark-mode text. Light grounds are neutrals only. (Jenny, 2026-10-09) |
 
+**Never baby blue.** The light teal tints (`--teal-100` `#D6ECF3`, `--teal-050` `#EDF6FA`, `--teal-200` `#7EC0D6`) exist for hairlines, table striping, and small fills only. They are never a background, a field, or a dominant color on any asset. A light DUS canvas is white or the Dudley neutrals; a colored canvas is the teal or ink field gradient. (Jenny, 2026-12-21, rejecting a light-teal boosted-post graphic: "we never use baby blue.")
+
 Proportions on a typical asset: ~70% white/neutral, ~20% teal, ~8% ink, ≤2% green. Dark-field assets invert: teal field dominant, green still ≤ ~8%.
 
 ## Typography — Lato, three weights
