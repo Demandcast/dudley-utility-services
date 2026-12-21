@@ -53,7 +53,7 @@ For carousels and decks: duplicate the appropriate slide/page section for more s
 
 ## Logo
 
-The DUS logo is the DUDLEY wordmark with **UTILITY SERVICES in Dudley Green (`#41BE48`), flush with the left edge of DUDLEY**. Confirmed by the client and the Dudley owners (2026-11-10). A teal descriptor was proposed in October 2026 and reversed. Never use, rebuild, or re-propose a teal or light blue version.
+The DUS logo is the DUDLEY wordmark with **UTILITY SERVICES in Dudley Green (`#41BE48`), flush with the left edge of DUDLEY**. Confirmed by the client and the Dudley owners (2026-11-10). Since December 2026, UTILITY SERVICES spans the full width of DUDLEY (D to Y); this is the cross-brand Dudley descriptor standard, and every Dudley brand's descriptor uses the same letter height. Older files with a shorter descriptor are superseded. A teal descriptor was proposed in October 2026 and reversed. Never use, rebuild, or re-propose a teal or light blue version.
 
 Masters are in `assets/logo/`, each as SVG, PDF, and a 3000px transparent PNG:
 

@@ -50,7 +50,7 @@ input:focus-visible,button:focus-visible{outline:2px solid #41BE48;outline-offse
 button{padding:12px 16px;border:0;border-radius:6px;background:#41BE48;color:#fff;font:700 1rem "Lato",sans-serif;cursor:pointer}
 .err{color:#fff;background:rgba(0,0,0,.25);padding:10px 12px;border-radius:6px}
 </style></head><body><main>
-<img src="/dus-brand/assets/dus-logo-white.png" alt="Dudley Utility Services" width="725" height="278">
+<img src="/dus-brand/assets/dus-logo-white.png" alt="Dudley Utility Services" width="725" height="297">
 <div><h1>WSP Qualifications Response</h1><p>Enter the password you were given to view this document.</p></div>
 ${error ? '<p class="err" role="alert">That password didn&rsquo;t match. Please try again.</p>' : ''}
 <form method="post" action="/wsp">
